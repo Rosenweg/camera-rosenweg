@@ -20,7 +20,7 @@ app-build-compileSDKVersion = "37"
 # Compose 1.13 / Material3 1.5 / core 1.19 (ueber commons) verlangen mindestens 37.1
 app-build-compileSDKMinor = "2"
 app-build-targetSDK = "36"
-app-build-minimumSDK = "29"
+app-build-minimumSDK = "26"
 app-build-javaVersion = "VERSION_25"
 app-build-kotlinJVMTarget = "25"
 [libraries]
