@@ -6,8 +6,6 @@
     <style name="FullScreenTheme" parent="AppTheme">
         <item name="android:windowContentOverlay">@null</item>
         <item name="android:windowActionBar">false</item>
-        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
-        <item name="android:enforceNavigationBarContrast">false</item>
         <item name="android:windowTranslucentStatus">true</item>
     </style>
 
