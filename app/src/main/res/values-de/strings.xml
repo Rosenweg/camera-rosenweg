@@ -10,14 +10,14 @@
     <string name="video_mode_error">Konnte nicht in den Videomodus wechseln</string>
     <string name="save_error_internal_storage">Es ist ein Fehler aufgetreten, weil der Speicherordner in den internen Speicher geändert wurde</string>
     <string name="camera_switch_error">Kamera kann nicht umgeschaltet werden</string>
-    <string name="click_to_resume_preview">Klicke auf das Bild, um bei der Vorschau zu bleiben</string>
+    <string name="click_to_resume_preview">Klicken Sie auf das Bild, um bei der Vorschau zu bleiben</string>
     <string name="photo_not_saved">Das Foto konnte nicht gespeichert werden</string>
     <string name="setting_resolution_failed">Korrekte Auflösung konnte nicht eingestellt werden</string>
     <string name="video_recording_failed">Videoaufzeichnung fehlgeschlagen, probiere eine andere Auflösung aus</string>
-    <string name="camera_in_use_error">Die Kamera wird von einer anderen App verwendet, bitte schließe die App und versuche es erneut</string>
+    <string name="camera_in_use_error">Die Kamera wird von einer anderen App verwendet, bitte schließen Sie die App und versuchen Sie es erneut</string>
     <string name="camera_configure_error">Beim Konfigurieren der Kamera ist ein Fehler aufgetreten</string>
     <string name="camera_disabled_by_admin_error">Kamera wird vom Administrator deaktiviert</string>
-    <string name="camera_dnd_error">Der „Bitte nicht stören“-Modus ist aktiviert. Bitte deaktiviere ihn und versuche es erneut</string>
+    <string name="camera_dnd_error">Der „Bitte nicht stören“-Modus ist aktiviert. Bitte deaktivieren Sie ihn und versuchen Sie es erneut</string>
     <string name="photo_capture_failed">Fotoaufnahme fehlgeschlagen</string>
     <string name="video_capture_insufficient_storage_error">Videoaufzeichnung aufgrund unzureichender Speicherkapazität fehlgeschlagen</string>
     <string name="toggle_photo_video">Zwischen Foto- und Videomodus umschalten</string>
@@ -27,7 +27,7 @@
     <string name="toggle_flash">Taschenlampenmodus umschalten</string>
     <string name="toggle_timer">Timermodus umschalten</string>
     <string name="faq_1_title">Was für eine Fotokomprimierungsqualität soll ich einstellen?</string>
-    <string name="faq_1_text">Das hängt von deinem Ziel ab. Für allgemeine Zwecke empfehlen die meisten 75%-80%, wodurch die Qualität immer noch sehr gut bleibt, aber die Dateigrösse drastisch reduziert ist im Vergleich zu 100%.</string>
+    <string name="faq_1_text">Das hängt von Ihrem Ziel ab. Für allgemeine Zwecke empfehlen die meisten 75%-80%, wodurch die Qualität immer noch sehr gut bleibt, aber die Dateigrösse drastisch reduziert ist im Vergleich zu 100%.</string>
     <string name="save_photos">Fotos und Videos speichern nach</string>
     <string name="show_preview">Vorschau des Fotos nach der Aufnahme anzeigen</string>
     <string name="shutter_sound">Auslöseton</string>
