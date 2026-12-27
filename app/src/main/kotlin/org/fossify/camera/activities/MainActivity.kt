@@ -665,7 +665,7 @@ class MainActivity : SimpleActivity(), PhotoProcessor.MediaSavedListener, Camera
         mRosenwegGestartet = true
         val gesperrt = (getSystemService(KEYGUARD_SERVICE) as android.app.KeyguardManager).isKeyguardLocked
         if (gesperrt) return // auf dem Sperrbildschirm keine Dialoge und keine Anmeldung
-        ch.rosenweg4303.cloud.Hinweis.beimErstenStart(this, "Deine Fotos und Videos")
+        ch.rosenweg4303.cloud.Hinweis.beimErstenStart(this, "Ihre Fotos und Videos")
         ch.rosenweg4303.cloud.Einstellungen.abgleichen(this) { recreate() }
     }
 
